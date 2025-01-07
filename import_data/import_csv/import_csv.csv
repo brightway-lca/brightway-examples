@@ -1,0 +1,12 @@
+﻿Activity database,Activity code,Activity name,Activity unit,Activity type,Exchange database,Exchange input,Exchange amount,Exchange unit,Exchange type,Exchange uncertainty type,Exchange loc,Exchange scale,Exchange negative
+mynewdb,Electricity-production,Electricity production imaginary,﻿kilowatt hour,process,mynewdb,Electricity-production,10,kilowatt hour,production,,,,
+mynewdb,Electricity-production,Electricity production imaginary,﻿kilowatt hour,process,mynewdb,Fuel-production,2,liter,technosphere,2,0.69,0.010,False
+mynewdb,Electricity-production,Electricity production imaginary,﻿kilowatt hour,process,mynewdb,Carbon-dioxide,1,kilogram,biosphere,2,0.00,0.095,False
+mynewdb,Electricity-production,Electricity production imaginary,﻿kilowatt hour,process,mynewdb,Sulphur-dioxide,0.1,kilogram,biosphere,2,-2.30,0.18,False
+mynewdb,Fuel-production,Fuel production also imaginary,kilogram,process,mynewdb,Fuel-production,100,liter,production,,,,
+mynewdb,Fuel-production,Fuel production also imaginary,kilogram,process,mynewdb,Carbon-dioxide,10,kilogram,biosphere,2,2.30,0.010,False
+mynewdb,Fuel-production,Fuel production also imaginary,kilogram,process,mynewdb,Sulphur-dioxide,2,kilogram,biosphere,2,0.69,0.095,False
+mynewdb,Fuel-production,Fuel production also imaginary,kilogram,process,mynewdb,Crude-oil,50,kilogram,biosphere,2,3.91,0.18,False
+mynewdb,Carbon-dioxide,Carbon dioxide emission,kilogram,biosphere,,,,,,,,,
+mynewdb,Sulphur-dioxide,Sulphur dioxide emission,kilogram,biosphere,,,,,,,,,
+mynewdb,Crude-oil,Crude oil ressource use,kilogram,biosphere,,,,,,,,,
